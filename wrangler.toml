@@ -1,0 +1,7 @@
+name = "r2-markdown-studio"
+compatibility_date = "2026-08-29"
+pages_build_output_dir = "./dist"
+
+[[r2_buckets]]
+binding = "TEST"
+bucket_name = "test"
