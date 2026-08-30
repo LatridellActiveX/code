@@ -21,8 +21,12 @@ Create the bucket once, then deploy the Pages site:
 ```bash
 npx wrangler r2 bucket create test
 npm run build
-npx wrangler pages deploy dist
+npm run deploy
 ```
+
+For Cloudflare Pages, use `npm run build` as the build command and
+`npm run deploy` as the deploy command. The deploy script uses the Pages
+deployment command rather than the Worker deployment command.
 
 The [`wrangler.toml`](./wrangler.toml) file maps the `test` bucket to the
 `TEST` binding used by [`functions/api/storage.js`](./functions/api/storage.js).
